@@ -20,3 +20,4 @@ def evaluate(data):
     return [('Quote ranking (lowest total first)',['Supplier','Units','Unit price (paise)','Delivery (paise)','Delivered total (paise)'],ranking),
             ('Order follow-up',['Order','Overdue?'],[(name,'Yes' if late(today,due,left,active) else 'No') for name,today,due,left,active in orders]),
             ('Supplier reliability',['Supplier','On-time share'],rates)]
+    
